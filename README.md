@@ -11,6 +11,12 @@ Enterprise migration of the **US business-intelligence estate of IVIRMA** (a mul
 
 > **Note:** This repository is a portfolio case study. It contains no client data, credentials, source files or internal system names. Metrics and object names shown are generalised.
 
+## 📸 Dashboard Preview
+
+![IVIRMA Tableau to Power BI migration – overview of all migrated reports](images/ivirma-migration-dashboard.png)
+
+<sub>One overview of all the reports I migrated: Finance FC Metrics, Prospect to Pregnancy, Practice Admin, MD Push Metrics and Authorizations. Uses illustrative sample data, so no client figures are shown.</sub>
+
 ---
 
 ## 🎯 Objective
