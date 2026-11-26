@@ -7,15 +7,28 @@
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![RLS](https://img.shields.io/badge/Row--Level%20Security-6E40C9?style=for-the-badge)
 
-Enterprise migration of the **US business-intelligence estate of IVIRMA** (a multi-region fertility healthcare network) from **Tableau Server** to **Power BI on Microsoft Fabric**. I owned the end-to-end migration of several production dashboards across Finance, Practice Administration, Physician Performance and Marketing — from reverse-engineering Tableau workbooks to delivering secured, pixel-matched Power BI reports published as Power BI Apps.
+Enterprise migration of the **US business-intelligence estate of IVIRMA** (a multi-region fertility healthcare network) from **Tableau Server** to **Power BI on Microsoft Fabric**. I owned the end-to-end migration of several production dashboards across Finance, Executive, Practice Administration and Physician Performance — from reverse-engineering Tableau workbooks to delivering secured, pixel-matched Power BI reports published as Power BI Apps.
 
 > **Note:** This repository is a portfolio case study. It contains no client data, credentials, source files or internal system names. Metrics and object names shown are generalised.
 
 ## 📸 Dashboard Preview
 
-![IVIRMA Tableau to Power BI migration – overview of all migrated reports](images/ivirma-migration-dashboard.png)
+### Migration overview
+![IVIRMA Tableau to Power BI migration – overview](images/ivirma-migration-dashboard.png)
 
-<sub>One overview of all the reports I migrated: Finance FC Metrics, Prospect to Pregnancy, Practice Admin, MD Push Metrics and Authorizations. Uses illustrative sample data, so no client figures are shown.</sub>
+### Finance · FC Metrics
+![Finance FC Metrics report](images/finance-fc-metrics.png)
+
+### Prospect to Pregnancy
+![Prospect to Pregnancy executive report](images/prospect-to-pregnancy.png)
+
+### Practice Admin
+![Practice Admin report](images/practice-admin.png)
+
+### MD Push Metrics
+![MD Push Metrics – MD Bonus Report](images/md-push-metrics.png)
+
+<sub>These images use illustrative sample data with generic regions, locations and physician codes. The page structure, KPIs, visual types and modelling techniques reflect the migrated Power BI reports, but no client data, names or figures are shown.</sub>
 
 ---
 
@@ -35,11 +48,10 @@ Retire the legacy Tableau Server estate and move every published view to Power B
 
 | Report | Domain | Scope | Highlights |
 |---|---|---|---|
-| **Finance – FC Metrics** | Finance / Financial Counselling | 14 published Tableau views | NP Volume by Provider, Surgery by FC by Month, Surgery by MD, ET Count by FC, Verification Count, VOB Count by Insurance Company, SuperBill Reconciliation, Authorization Count, Cycles Cleared by Gnd/Srg, Progress Note Count, % Consults Done, NP Financial Consults |
-| **Prospect to Pregnancy** | Executive / Patient Funnel | Executive dashboard + 4 companion views | Semantic model built from scratch: 2 dimensions, 4 relationships, **30 DAX measures**, dynamic titles, **16 RLS roles** |
-| **Practice Admin** | Operations | Appointment capacity & retrieval views | Available vs Filled NP/RP appointments matrix, VOR YTD by physician, heat map; **18 RLS roles**; 21-point legacy-report audit |
-| **MD Push Metrics** | Physician Performance | Physician KPI / bonus metrics | Physician-group RLS, canvas & resolution standardisation |
-| **NPS Survey Data** | Marketing / Patient Experience | Survey dataset | Fabric view + model support |
+| **Finance – FC Metrics** | Finance / Financial Counselling | 12 ADO views + NPS Survey Data · 14 tables · 45 measures | NP Volume by Provider, Surgery by FC by Month, Surgery by MD, ET Count by FC, Verification Count, VOB Count by Insurance Company, SuperBill Reconciliation, Authorization Count, Cycles Cleared by Gnd/Srg, Progress Note Count, % Consults Done, NP Financial Consults, NPS Survey Data |
+| **Prospect to Pregnancy** | Executive / Patient Funnel | Executive dashboard (4 companion views assessed) | Semantic model built from scratch: 2 dimensions, 4 relationships, **30 DAX measures**, dynamic titles, **16 RLS roles** |
+| **Practice Admin** | Operations | ADO 89, 92, 93 merged into the shared report | Available vs Filled NP/RP appointments matrix, VOR YTD by physician, cancelled-reasons view; **18 RLS roles** reviewed and fixed; 21-point audit against 28 Tableau views |
+| **MD Push Metrics** | Physician Performance | MD Bonus Report · 70+ table model | Physicians RLS role, canvas & resolution standardisation (Fit to page) |
 
 ---
 
